@@ -1,0 +1,2 @@
+*.safetensors filter=lfs diff=lfs merge=lfs -text
+lora_model/lora_model/adapter_model.safetensors filter=lfs diff=lfs merge=lfs -text
